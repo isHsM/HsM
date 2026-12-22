@@ -170,6 +170,7 @@ async function updateAparatStatus(){
 const card=document.getElementById("aparat-live-card"),label=document.getElementById("aparat-live-text"),time=document.getElementById("aparat-live-time");
 card.classList.remove("live","offline","unknown");card.classList.add("unknown");label.textContent="در حال بررسی وضعیت آپارات...";
 try{const response=await fetch("./aparat-status.json?t="+Date.now(),{cache:"no-store"});if(!response.ok)throw new Error("Status file unavailable");const data=await response.json();
+card.classList.remove("unknown");
 if(data.status==="live"){card.classList.add("live");label.textContent="LIVE — پخش زنده فعال است"}else if(data.status==="offline"){card.classList.add("offline");label.textContent="OFFLINE — در حال حاضر پخش زنده نیست"}else{card.classList.add("unknown");label.textContent="وضعیت استریم نامشخص است"}
 time.textContent=data.checkedAt?"آخرین بررسی: "+new Date(data.checkedAt).toLocaleTimeString("fa-IR"):"";
 }catch(error){card.classList.add("unknown");label.textContent="وضعیت استریم نامشخص است";time.textContent="خطا در دریافت اطلاعات";console.error("Aparat status error:",error)}
