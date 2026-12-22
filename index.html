@@ -26,6 +26,8 @@ nav{height:78px;display:flex;align-items:center;justify-content:space-between;ga
 .navlinks a{position:relative;transition:.25s}
 .navlinks a:after{content:"";position:absolute;bottom:-9px;right:0;width:0;height:1px;background:var(--cyan);box-shadow:0 0 8px var(--cyan);transition:.3s}
 .navlinks a:hover{color:var(--cyan)}.navlinks a:hover:after{width:100%}
+.navlinks .nav-social{color:var(--cyan)}
+.social-symbol svg{width:27px;height:27px;display:block;overflow:visible}.social-symbol svg path,.social-symbol svg rect,.social-symbol svg circle,.social-symbol svg polygon{vector-effect:non-scaling-stroke}
 .navright{display:flex;align-items:center;gap:15px}
 .navstatus{direction:ltr;display:flex;align-items:center;gap:8px;color:#83a2ac;font-size:10px;letter-spacing:1px}
 .pulse{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);animation:pulse 1.5s infinite}
@@ -121,7 +123,7 @@ footer{padding:28px 0 35px;color:#68818a;font-size:10px}
 <div class="topline"></div><canvas id="fx" aria-hidden="true"></canvas><div class="noise"></div><div class="cursor-aura" id="cursor-aura"></div>
 <header><nav class="wrap">
 <a class="logo" href="#home" aria-label="HsM home">HsM<span>.</span></a>
-<div class="navlinks"><a href="#home">خانه</a><a href="#identity">هویت HsM</a><a href="#social">ارتباط با ما</a></div>
+<div class="navlinks"><a href="#home">خانه</a><a href="#identity">هویت HsM</a><a class="nav-social" href="#social">شبکه‌های اجتماعی</a><a href="https://www.youtube.com/@Hesam_GamerX" target="_blank" rel="noopener noreferrer">یوتیوب ↗</a><a href="https://www.aparat.com/Hesam_GamerX" target="_blank" rel="noopener noreferrer">آپارات ↗</a></div>
 <div class="navright"><div class="navstatus"><i class="pulse"></i> COMMUNITY ONLINE</div><a class="navbutton" href="#social">ENTER HsM <span>↗</span></a></div>
 </nav></header>
 <main>
@@ -153,11 +155,11 @@ footer{padding:28px 0 35px;color:#68818a;font-size:10px}
 <section class="section wrap" id="social">
 <div class="section-head reveal"><div><div class="section-en">FIND YOUR CHANNEL / 002</div><h3>اتصال به شبکه HsM</h3></div><p>تمام راه‌های ارتباطی رسمی در یک نقطه؛ برای دنبال‌کردن محتوا و همراه‌شدن با جامعه.</p></div>
 <div class="social-grid">
-<a class="social reveal" href="https://t.me/HsM_GX" target="_blank" rel="noopener noreferrer" style="--accent:#50dfff;--aura:rgba(54,185,255,.3)"><div class="social-symbol">➤</div><h4>Telegram</h4><p>ارتباط و اطلاعیه‌ها</p><span class="social-arrow">↗</span></a>
-<a class="social reveal" href="https://www.youtube.com/@Hesam_GamerX" target="_blank" rel="noopener noreferrer" style="--accent:#ff5369;--aura:rgba(255,55,85,.25)"><div class="social-symbol">▶</div><h4>YouTube</h4><p>ویدیو و محتوای HsM</p><span class="social-arrow">↗</span></a>
-<a class="social reveal" href="https://www.aparat.com/Hesam_GamerX" target="_blank" rel="noopener noreferrer" style="--accent:#50f2ff;--aura:rgba(80,242,255,.25)"><div class="social-symbol">▷</div><h4>Aparat</h4><p>ویدیو و پخش زنده</p><span class="social-arrow">↗</span></a>
-<a class="social reveal" href="https://www.rubika.ir/HsM__GX" target="_blank" rel="noopener noreferrer" style="--accent:#a895ff;--aura:rgba(139,123,255,.28)"><div class="social-symbol">◈</div><h4>Rubika</h4><p>صفحه رسمی HsM</p><span class="social-arrow">↗</span></a>
-<a class="social reveal" href="ts3server://217.18.90.7:1885" style="--accent:#50f2ff;--aura:rgba(80,242,255,.25)"><div class="social-symbol">◉</div><h4>TeamSpeak 3</h4><p dir="ltr">217.18.90.7:1885</p><span class="social-arrow">↗</span></a>
+<a class="social reveal" href="https://t.me/HsM_GX" target="_blank" rel="noopener noreferrer" style="--accent:#50dfff;--aura:rgba(54,185,255,.3)"><div class="social-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.7 3.3 18.5 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.6.6-1.2.6l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.6 1.1 12c-1.1-.3-1.1-1 .2-1.5L20 3.2c.9-.3 1.9.2 1.7.1Z"/></svg></div><h4>Telegram</h4><p>ارتباط و اطلاعیه‌ها</p><span class="social-arrow">↗</span></a>
+<a class="social reveal" href="https://www.youtube.com/@Hesam_GamerX" target="_blank" rel="noopener noreferrer" style="--accent:#ff5369;--aura:rgba(255,55,85,.25)"><div class="social-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.7V8.3l6.3 3.7-6.3 3.7Z"/></svg></div><h4>YouTube</h4><p>ویدیو و محتوای HsM</p><span class="social-arrow">↗</span></a>
+<a class="social reveal" href="https://www.aparat.com/Hesam_GamerX" target="_blank" rel="noopener noreferrer" style="--accent:#50f2ff;--aura:rgba(80,242,255,.25)"><div class="social-symbol"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M5 7.2c0-1.5 1.2-2.7 2.7-2.7h16.6c1.5 0 2.7 1.2 2.7 2.7v17.6c0 1.5-1.2 2.7-2.7 2.7H7.7C6.2 27.5 5 26.3 5 24.8V7.2Z"/><path fill="#071016" d="M11 10.1c1.1-1 2.8-1.3 4.2-.7l-3.4 3.4-2-1.9 1.2-.8Zm10 0c-1.1-1-2.8-1.3-4.2-.7l3.4 3.4 2-1.9-1.2-.8ZM9.8 15.2l4.4-4.4 2 2-4.4 4.4-2-2Zm12.4 0-4.4-4.4-2 2 4.4 4.4 2-2Zm-10.5 5.2 3.1-3.1 3.1 3.1c-1.7 1.3-4.5 1.3-6.2 0Z"/></svg></div><h4>Aparat</h4><p>ویدیو و پخش زنده</p><span class="social-arrow">↗</span></a>
+<a class="social reveal" href="https://www.rubika.ir/HsM__GX" target="_blank" rel="noopener noreferrer" style="--accent:#a895ff;--aura:rgba(139,123,255,.28)"><div class="social-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c5.4 0 9.8 3.8 9.8 8.6 0 4.7-4.4 8.5-9.8 8.5-1.1 0-2.2-.2-3.2-.5L3 21l1.3-4.6a8 8 0 0 1-2.1-5.6c0-4.8 4.4-8.6 9.8-8.6Zm-3.4 4.7v8.2h2.1v-3.2h1.2l2.1 3.2h2.5l-2.5-3.6c1.2-.5 1.8-1.3 1.8-2.4 0-1.5-1.2-2.2-3.2-2.2H8.6Zm2.1 1.8h1.6c.9 0 1.3.2 1.3.8s-.4.8-1.3.8h-1.6V8.7Z"/></svg></div><h4>Rubika</h4><p>صفحه رسمی HsM</p><span class="social-arrow">↗</span></a>
+<a class="social reveal" href="ts3server://217.18.90.7:1885" style="--accent:#50f2ff;--aura:rgba(80,242,255,.25)"><div class="social-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 13v-2a8 8 0 0 1 16 0v2M4 12h2.2a1.8 1.8 0 0 1 1.8 1.8v3.4A1.8 1.8 0 0 1 6.2 19H6a2 2 0 0 1-2-2v-5Zm16 0h-2.2a1.8 1.8 0 0 0-1.8 1.8v3.4a1.8 1.8 0 0 0 1.8 1.8h.2a2 2 0 0 0 2-2v-5Z"/><path fill="currentColor" d="M10 20h4v1.5h-4z"/></svg></div><h4>TeamSpeak 3</h4><p dir="ltr">217.18.90.7:1885</p><span class="social-arrow">↗</span></a>
 </div>
 <div class="aboutline reveal"><div><strong>یک نام. یک هویت. <span>HsM.</span></strong><p>گیمینگ مدرن، طراحی دارک و ارتباط با جامعه.</p></div><div class="wordmark">PLAY DIFFERENT.</div></div>
 </section>
