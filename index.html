@@ -27,7 +27,7 @@ nav{height:78px;display:flex;align-items:center;justify-content:space-between;ga
 .navlinks a:after{content:"";position:absolute;bottom:-9px;right:0;width:0;height:1px;background:var(--cyan);box-shadow:0 0 8px var(--cyan);transition:.3s}
 .navlinks a:hover{color:var(--cyan)}.navlinks a:hover:after{width:100%}
 .navlinks .nav-social{color:var(--cyan)}
-.social-symbol svg{width:27px;height:27px;display:block;overflow:visible}.social-symbol svg path,.social-symbol svg rect,.social-symbol svg circle,.social-symbol svg polygon{vector-effect:non-scaling-stroke}
+.social-symbol svg{width:27px;height:27px;display:block;overflow:visible}.social-symbol svg path:not([fill]),.social-symbol svg rect:not([fill]),.social-symbol svg circle:not([fill]),.social-symbol svg polygon:not([fill]){fill:currentColor}.social-symbol svg path,.social-symbol svg rect,.social-symbol svg circle,.social-symbol svg polygon{vector-effect:non-scaling-stroke}
 .navright{display:flex;align-items:center;gap:15px}
 .navstatus{direction:ltr;display:flex;align-items:center;gap:8px;color:#83a2ac;font-size:10px;letter-spacing:1px}
 .pulse{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);animation:pulse 1.5s infinite}
