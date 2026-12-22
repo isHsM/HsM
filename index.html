@@ -68,11 +68,11 @@ nav{height:78px;display:flex;align-items:center;justify-content:space-between;ga
 .tl1{top:13%;right:-1%}.tl2{bottom:17%;left:-3%}.tl3{top:47%;left:-8%}
 .coord{position:absolute;bottom:2%;right:10%;direction:ltr;color:#48646e;font:9px Consolas,monospace;letter-spacing:2px}
 .livebox{display:inline-flex;align-items:center;flex-wrap:wrap;gap:10px;max-width:100%;padding:10px 14px;margin-bottom:24px;border:1px solid rgba(80,242,255,.32);background:rgba(4,19,25,.72);color:#b9eaf0;font-size:11px;backdrop-filter:blur(12px)}
-.live-dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#ffc44d;box-shadow:0 0 10px #ffc44d}
+.live-dot{width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#ffb000;box-shadow:0 0 14px #ffb000,0 0 4px #fff2b0}
 .livebox a{text-decoration:underline;text-underline-offset:3px;color:var(--cyan)}
-.livebox.live{border-color:rgba(0,235,135,.5);color:#6effbd}.livebox.live .live-dot{background:#00eb87;box-shadow:0 0 12px #00eb87;animation:pulse 1s infinite}
-.livebox.offline{border-color:rgba(255,92,102,.42);color:#ff9299}.livebox.offline .live-dot{background:#ff5c66;box-shadow:0 0 12px #ff5c66}
-.live-time{font-size:9px;color:#66828b}
+.livebox.live{border-color:rgba(0,255,145,.9);background:rgba(0,55,31,.88);color:#75ffc0;box-shadow:0 0 22px rgba(0,255,145,.16),inset 0 0 18px rgba(0,255,145,.08)}.livebox.live .live-dot{background:#00ff91;box-shadow:0 0 16px #00ff91,0 0 5px #d5ffeb;animation:pulse 1s infinite}
+.livebox.offline{border-color:rgba(255,48,68,.95);background:rgba(65,5,15,.9);color:#ff7888;box-shadow:0 0 22px rgba(255,48,68,.18),inset 0 0 18px rgba(255,48,68,.09)}.livebox.offline .live-dot{background:#ff3048;box-shadow:0 0 16px #ff3048,0 0 5px #ffe0e4}
+.livebox.unknown{border-color:rgba(255,176,0,.95);background:rgba(63,39,0,.88);color:#ffd36a;box-shadow:0 0 22px rgba(255,176,0,.18),inset 0 0 18px rgba(255,176,0,.08)}.livebox.unknown .live-dot{background:#ffb000;box-shadow:0 0 16px #ffb000,0 0 5px #fff0b8}.live-time{font-size:9px;color:#9db0b6}.livebox.unknown .live-time{color:#ffd36a}
 .ticker{overflow:hidden;border-top:1px solid rgba(80,242,255,.16);border-bottom:1px solid rgba(80,242,255,.16);background:linear-gradient(90deg,rgba(0,168,190,.07),rgba(3,12,18,.9),rgba(0,168,190,.07))}
 .ticker-track{display:flex;width:max-content;animation:ticker 32s linear infinite;direction:ltr}
 .ticker span{display:flex;align-items:center;gap:20px;padding:15px 27px;color:#8ca9b1;font:10px Consolas,monospace;letter-spacing:3px}
@@ -157,7 +157,7 @@ footer{padding:28px 0 35px;color:#68818a;font-size:10px}
 <div class="social-grid">
 <a class="social reveal" href="https://t.me/HsM_GX" target="_blank" rel="noopener noreferrer" style="--accent:#50dfff;--aura:rgba(54,185,255,.3)"><div class="social-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.7 3.3 18.5 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.6.6-1.2.6l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.6 1.1 12c-1.1-.3-1.1-1 .2-1.5L20 3.2c.9-.3 1.9.2 1.7.1Z"/></svg></div><h4>Telegram</h4><p>ارتباط و اطلاعیه‌ها</p><span class="social-arrow">↗</span></a>
 <a class="social reveal" href="https://www.youtube.com/@Hesam_GamerX" target="_blank" rel="noopener noreferrer" style="--accent:#ff5369;--aura:rgba(255,55,85,.25)"><div class="social-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.7V8.3l6.3 3.7-6.3 3.7Z"/></svg></div><h4>YouTube</h4><p>ویدیو و محتوای HsM</p><span class="social-arrow">↗</span></a>
-<a class="social reveal" href="https://www.aparat.com/Hesam_GamerX" target="_blank" rel="noopener noreferrer" style="--accent:#50f2ff;--aura:rgba(80,242,255,.25)"><div class="social-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1.5A10.5 10.5 0 1 0 22.5 12 10.51 10.51 0 0 0 12 1.5Zm-2.2 14.8V7.7l7.1 4.3-7.1 4.3Z"/></svg></div><h4>Aparat</h4><p>محتوای ویدیویی و پخش زنده HsM</p><span class="social-arrow">↗</span></a>
+<a class="social reveal" href="https://www.aparat.com/Hesam_GamerX" target="_blank" rel="noopener noreferrer" style="--accent:#ff6a00;--aura:rgba(255,106,0,.34)"><div class="social-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1.5A10.5 10.5 0 1 0 22.5 12 10.51 10.51 0 0 0 12 1.5Zm-2.2 14.8V7.7l7.1 4.3-7.1 4.3Z"/></svg></div><h4>Aparat</h4><p>محتوای ویدیویی و پخش زنده HsM</p><span class="social-arrow">↗</span></a>
 <a class="social reveal" href="https://www.rubika.ir/HsM__GX" target="_blank" rel="noopener noreferrer" style="--accent:#a895ff;--aura:rgba(139,123,255,.28)"><div class="social-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7Zm0 3.1 5.8 3.2-5.8 3.2-5.8-3.2Zm-6.5 5.2 5.2 2.9v5.8l-5.2-2.9Zm13 0v5.8l-5.2 2.9v-5.8Z"/></svg></div><h4>Rubika</h4><p>صفحه رسمی HsM در روبیکا</p><span class="social-arrow">↗</span></a>
 <a class="social reveal" href="ts3server://217.18.90.7:1885" style="--accent:#50f2ff;--aura:rgba(80,242,255,.25)"><div class="social-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 13v-2a8 8 0 0 1 16 0v2M4 12h2.2a1.8 1.8 0 0 1 1.8 1.8v3.4A1.8 1.8 0 0 1 6.2 19H6a2 2 0 0 1-2-2v-5Zm16 0h-2.2a1.8 1.8 0 0 0-1.8 1.8v3.4a1.8 1.8 0 0 0 1.8 1.8h.2a2 2 0 0 0 2-2v-5Z"/><path fill="currentColor" d="M10 20h4v1.5h-4z"/></svg></div><h4>TeamSpeak 3</h4><p dir="ltr">217.18.90.7:1885</p><span class="social-arrow">↗</span></a>
 </div>
@@ -168,11 +168,11 @@ footer{padding:28px 0 35px;color:#68818a;font-size:10px}
 <script>
 async function updateAparatStatus(){
 const card=document.getElementById("aparat-live-card"),label=document.getElementById("aparat-live-text"),time=document.getElementById("aparat-live-time");
-card.classList.remove("live","offline");label.textContent="در حال بررسی وضعیت آپارات...";
+card.classList.remove("live","offline","unknown");card.classList.add("unknown");label.textContent="در حال بررسی وضعیت آپارات...";
 try{const response=await fetch("./aparat-status.json?t="+Date.now(),{cache:"no-store"});if(!response.ok)throw new Error("Status file unavailable");const data=await response.json();
-if(data.status==="live"){card.classList.add("live");label.textContent="LIVE — پخش زنده فعال است"}else if(data.status==="offline"){card.classList.add("offline");label.textContent="OFFLINE — در حال حاضر پخش زنده نیست"}else{label.textContent="وضعیت استریم نامشخص است"}
+if(data.status==="live"){card.classList.add("live");label.textContent="LIVE — پخش زنده فعال است"}else if(data.status==="offline"){card.classList.add("offline");label.textContent="OFFLINE — در حال حاضر پخش زنده نیست"}else{card.classList.add("unknown");label.textContent="وضعیت استریم نامشخص است"}
 time.textContent=data.checkedAt?"آخرین بررسی: "+new Date(data.checkedAt).toLocaleTimeString("fa-IR"):"";
-}catch(error){label.textContent="وضعیت استریم نامشخص است";time.textContent="خطا در دریافت اطلاعات";console.error("Aparat status error:",error)}
+}catch(error){card.classList.add("unknown");label.textContent="وضعیت استریم نامشخص است";time.textContent="خطا در دریافت اطلاعات";console.error("Aparat status error:",error)}
 }
 updateAparatStatus();setInterval(updateAparatStatus,60000);
 const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
